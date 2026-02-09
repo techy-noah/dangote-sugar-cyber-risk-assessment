@@ -165,4 +165,4 @@ No live systems were tested, and all analysis is based on publicly known industr
 
 **Name:** Noah Ayanbode
 **Focus Area:** Cybersecurity / GRC / SOC  
-**GitHub:** https://github.com/yourusername
+**GitHub:** https://github.com/techy-noah
